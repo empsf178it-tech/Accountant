@@ -1,0 +1,1306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AXIS LEDGER — Accounting & Tax Advisory | Architectural Financial Systems</title>
+  <meta name="description" content="Axis Ledger transforms complex financial records into organized insights, accurate decisions, and confident growth through architectural precision.">
+  
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <!-- Premium Google Fonts: Plus Jakarta Sans, Outfit, Inter, Space Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom CSS System -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Sticky Executive Navigation Bar -->
+  <nav class="navbar-axis">
+    <a href="#hero" class="brand-logo">
+      <div class="brand-icon"></div>
+      <div class="brand-title">AXIS <span>LEDGER</span></div>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <ul class="nav-links-desktop">
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#calculator">Calculator</a></li>
+      <li><a href="#journey">Process</a></li>
+      <li><a href="#gallery">Insights</a></li>
+      <li><a href="#assessment">Audit Score</a></li>
+      <li><a href="#why-axis">Why Us</a></li>
+    </ul>
+
+    <!-- Executive CTA -->
+    <div class="nav-cta-desktop">
+      <button class="btn-axis-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+        Start a Conversation
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Toggle -->
+    <button class="mobile-nav-toggle" aria-label="Toggle Navigation">
+      <div class="hamburger-line"></div>
+    </button>
+  </nav>
+
+  <!-- Mobile Navigation Drawer / Floating Dropdown -->
+  <div class="drawer-backdrop"></div>
+  <div class="mobile-drawer">
+    <div class="mobile-drawer-header d-flex align-items-center justify-content-between">
+      <div class="brand-title">AXIS <span>LEDGER</span></div>
+      <button class="mobile-drawer-close" aria-label="Close Menu">✕</button>
+    </div>
+    
+    <ul class="mobile-nav-links">
+      <li><a href="#hero" class="active">Home</a></li>
+      <li><a href="#approach">Our Approach</a></li>
+      <li><a href="#expertise">Expertise</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#calculator">ROI Calculator</a></li>
+      <li><a href="#journey">Process</a></li>
+      <li><a href="#gallery">Insights</a></li>
+      <li><a href="#assessment">Audit Score</a></li>
+      <li><a href="#why-axis">Why Us</a></li>
+    </ul>
+
+    <div class="mobile-drawer-footer">
+      <button class="btn-axis-primary w-100 justify-content-center" data-bs-toggle="modal" data-bs-target="#contactModal">
+        Talk to an Accountant
+      </button>
+    </div>
+  </div>
+
+  <!-- Page Wrapper -->
+  <div class="page-wrapper">
+
+    <!-- MAIN CONTENT SECTIONS -->
+    <main>
+
+      <!-- SECTION 1: FULL-VIEWPORT EXECUTIVE HERO -->
+      <section id="hero" class="hero-section env-dark">
+        <div class="grid-overlay"></div>
+        <div class="container">
+          <div class="row align-items-center min-vh-100 py-5 gy-5">
+            <!-- Left Side: Narrative & CTAs -->
+            <div class="col-lg-6">
+              <div class="hero-content-box">
+                <div class="eyebrow"><span class="badge-dot"></span> ACCOUNTING · TAX · FINANCIAL CLARITY</div>
+                <h1 class="hero-heading">When Every Number Matters, <span class="text-copper">Clarity Matters</span> More.</h1>
+                <p class="hero-subtitle">
+                  Axis Ledger transforms complex financial records into organized insights, accurate decisions, and confident growth.
+                </p>
+                <div class="d-flex flex-wrap gap-3 align-items-center">
+                  <a href="#expertise" class="btn-axis-primary">
+                    Explore Our Expertise <i data-lucide="arrow-right"></i>
+                  </a>
+                  <button class="btn-axis-outline" data-bs-toggle="modal" data-bs-target="#contactModal">
+                    Start a Conversation
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side: Unique Generated Asset & Circular Rotating Text Stamp -->
+            <div class="col-lg-6">
+              <div class="hero-visual-wrapper">
+                <div class="hero-image-frame">
+                  <img src="assets/images/hero_financial_sculpture.jpg" alt="Axis Ledger Financial Architecture Sculpture" class="img-fluid hero-sculpture-img">
+                  <div class="image-glow-overlay"></div>
+                </div>
+
+                <!-- Circular Rotating Text Badge / Stamp -->
+                <div class="rotating-text-stamp">
+                  <svg viewBox="0 0 200 200" class="rotating-svg">
+                    <path id="textCirclePath" d="M 100, 100 m -75, 0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0" fill="none"/>
+                    <text class="stamp-text">
+                      <textPath href="#textCirclePath" startOffset="0%">
+                        FINANCIAL CLARITY • ARCHITECTURAL PRECISION • AXIS LEDGER •
+                      </textPath>
+                    </text>
+                  </svg>
+                  <div class="stamp-center">
+                    <div class="stamp-dot"></div>
+                  </div>
+                </div>
+
+                <!-- Floating Financial Precision Pills -->
+                <div class="hero-float-pill pill-top">
+                  <i data-lucide="shield-check" class="text-copper me-2"></i>
+                  <span>100% Audit Ready</span>
+                </div>
+                <div class="hero-float-pill pill-bottom">
+                  <i data-lucide="trending-up" class="text-copper me-2"></i>
+                  <span>$450M+ Capital Optimized</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-indicator">
+          <span>Scroll to Explore</span>
+          <div class="mouse-icon">
+            <div class="mouse-wheel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: FROM CHAOS TO ORDER (STORY OF STRUCTURE) -->
+      <section id="approach" class="chaos-section env-dark">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <!-- Left Side: Narrative Card -->
+            <div class="col-lg-6">
+              <div class="chaos-card-wrapper">
+                <div class="eyebrow">STORY OF STRUCTURE</div>
+                <h2 class="display-5 text-warm mb-4">From Financial Chaos to Clear Direction.</h2>
+                <p class="text-muted-warm lead mb-4">
+                  Accounting is more than recording numbers. It's about creating the structure behind better decisions.
+                </p>
+                <p class="text-muted-warm mb-0">
+                  Unorganized transactions, scattered ledgers, and reactive tax planning drain corporate momentum. Axis Ledger establishes an architectural framework that aligns every data point into an actionable financial roadmap.
+                </p>
+              </div>
+            </div>
+
+            <!-- Right Side: Custom Generated 3D Visual Asset -->
+            <div class="col-lg-6">
+              <div class="structure-visual-wrapper">
+                <div class="structure-image-frame">
+                  <img src="assets/images/chaos_to_order.jpg" alt="Financial Chaos Aligning into Architectural Ledger Structure" class="img-fluid structure-img">
+                  <div class="image-glow-overlay"></div>
+                  <div class="structure-badge">CHAOS TO STRUCTURE</div>
+                </div>
+                
+                <!-- Floating Info Pill -->
+                <div class="structure-float-pill">
+                  <i data-lucide="layers" class="text-copper me-2"></i>
+                  <span>Double-Entry Reconciliation Matrix</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: THE BALANCE POINT (INTERACTIVE CLICK MODAL CARDS) -->
+      <section id="expertise" class="balance-section env-dark">
+        <div class="container">
+          <div class="text-center max-w-700 mx-auto">
+            <div class="eyebrow justify-content-center">SPATIAL EXPERTISE · CLICK TO EXPLORE</div>
+            <h2 class="display-4 text-warm">The Balance Point</h2>
+            <p class="text-muted-warm">
+              Click any capability point below to open an executive deep-dive analysis.
+            </p>
+          </div>
+
+          <div class="balance-grid">
+            <!-- Node 01: Accounting -->
+            <div class="expertise-node" 
+                 data-bs-toggle="modal" data-bs-target="#balancePointModal"
+                 data-capability-id="1">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="node-num mb-0">01 / CAPABILITY</div>
+                <div class="click-hint-badge"><i data-lucide="maximize-2" class="text-copper"></i> Details</div>
+              </div>
+              <h3 class="h4 text-warm mb-2">Accounting</h3>
+              <p class="text-muted-warm small mb-0">
+                Rigorous general ledger management, chart of accounts design, and transaction integrity.
+              </p>
+            </div>
+
+            <!-- Node 02: Tax Planning -->
+            <div class="expertise-node" 
+                 data-bs-toggle="modal" data-bs-target="#balancePointModal"
+                 data-capability-id="2">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="node-num mb-0">02 / CAPABILITY</div>
+                <div class="click-hint-badge"><i data-lucide="maximize-2" class="text-copper"></i> Details</div>
+              </div>
+              <h3 class="h4 text-warm mb-2">Tax Planning</h3>
+              <p class="text-muted-warm small mb-0">
+                Proactive corporate tax optimization, deduction structuring, and forward planning.
+              </p>
+            </div>
+
+            <!-- Node 03: Bookkeeping -->
+            <div class="expertise-node" 
+                 data-bs-toggle="modal" data-bs-target="#balancePointModal"
+                 data-capability-id="3">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="node-num mb-0">03 / CAPABILITY</div>
+                <div class="click-hint-badge"><i data-lucide="maximize-2" class="text-copper"></i> Details</div>
+              </div>
+              <h3 class="h4 text-warm mb-2">Bookkeeping</h3>
+              <p class="text-muted-warm small mb-0">
+                Automated transaction reconciliation, accurate journal entries, and ledger maintenance.
+              </p>
+            </div>
+
+            <!-- Node 04: Financial Reporting -->
+            <div class="expertise-node" 
+                 data-bs-toggle="modal" data-bs-target="#balancePointModal"
+                 data-capability-id="4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="node-num mb-0">04 / CAPABILITY</div>
+                <div class="click-hint-badge"><i data-lucide="maximize-2" class="text-copper"></i> Details</div>
+              </div>
+              <h3 class="h4 text-warm mb-2">Financial Reporting</h3>
+              <p class="text-muted-warm small mb-0">
+                Executive balance sheets, profit & loss analysis, and cash flow statement clarity.
+              </p>
+            </div>
+
+            <!-- Node 05: Business Advisory -->
+            <div class="expertise-node" 
+                 data-bs-toggle="modal" data-bs-target="#balancePointModal"
+                 data-capability-id="5">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="node-num mb-0">05 / CAPABILITY</div>
+                <div class="click-hint-badge"><i data-lucide="maximize-2" class="text-copper"></i> Details</div>
+              </div>
+              <h3 class="h4 text-warm mb-2">Business Advisory</h3>
+              <p class="text-muted-warm small mb-0">
+                Strategic growth planning, working capital advice, and risk assessment models.
+              </p>
+            </div>
+
+            <!-- Node 06: Compliance -->
+            <div class="expertise-node" 
+                 data-bs-toggle="modal" data-bs-target="#balancePointModal"
+                 data-capability-id="6">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="node-num mb-0">06 / CAPABILITY</div>
+                <div class="click-hint-badge"><i data-lucide="maximize-2" class="text-copper"></i> Details</div>
+              </div>
+              <h3 class="h4 text-warm mb-2">Compliance</h3>
+              <p class="text-muted-warm small mb-0">
+                Regulatory filing, statutory audit preparation, and complete tax authority alignment.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: THE FINANCIAL SYSTEM -->
+      <section id="system" class="system-section env-dark">
+        <div class="container">
+          <div class="text-center mb-5">
+            <div class="eyebrow justify-content-center">THE METHODOLOGY</div>
+            <h2 class="display-5 text-warm">How Financial Intelligence Moves</h2>
+          </div>
+
+          <div class="system-pipeline">
+            <div class="pipeline-step">
+              <div class="step-icon"><i data-lucide="file-text"></i></div>
+              <h3 class="h5 text-warm mb-2">Records</h3>
+              <p class="text-muted-warm small mb-0">Raw financial inputs gathered and categorized.</p>
+            </div>
+
+            <div class="pipeline-step">
+              <div class="step-icon"><i data-lucide="check-circle"></i></div>
+              <h3 class="h5 text-warm mb-2">Accuracy</h3>
+              <p class="text-muted-warm small mb-0">Multi-point validation and audit verification.</p>
+            </div>
+
+            <div class="pipeline-step">
+              <div class="step-icon"><i data-lucide="line-chart"></i></div>
+              <h3 class="h5 text-warm mb-2">Insight</h3>
+              <p class="text-muted-warm small mb-0">Converting static balance sheets into strategic forecasts.</p>
+            </div>
+
+            <div class="pipeline-step">
+              <div class="step-icon"><i data-lucide="compass"></i></div>
+              <h3 class="h5 text-warm mb-2">Decision</h3>
+              <p class="text-muted-warm small mb-0">Confident executive actions backed by solid numbers.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: UNIQUE SERVICES ARCHITECTURE HUB -->
+      <section id="services" class="services-section env-dark">
+        <div class="container">
+          <div class="text-center max-w-700 mx-auto mb-5">
+            <div class="eyebrow justify-content-center">SERVICES ARCHITECTURE HUB</div>
+            <h2 class="display-4 text-warm">Structured Advisory Built for Scale</h2>
+            <p class="text-muted-warm lead">Interactive financial capability matrix tailored for enterprise leadership.</p>
+          </div>
+
+          <div class="service-architecture-layout">
+            <!-- Left Side: Dynamic Central Architectural Service Showcase -->
+            <div class="service-main-card">
+              <!-- Custom 3D Architecture Hub Background Image -->
+              <img src="assets/images/service_hub.jpg" alt="Axis Ledger Services Architecture Hub" class="service-bg-img">
+              <div class="service-card-overlay"></div>
+
+              <div class="service-card-content position-relative z-3">
+                <div class="d-flex align-items-center justify-content-between mb-3">
+                  <div class="eyebrow mb-0"><span class="badge-dot"></span> <span id="main-service-node">NODE 01 / ANCHOR</span></div>
+                  <div class="service-status-pill"><i data-lucide="activity" class="text-copper me-1"></i> ACTIVE SYSTEM</div>
+                </div>
+
+                <h3 id="main-service-title" class="display-6 text-warm mb-3">Accounting & Financial Management</h3>
+                <p id="main-service-desc" class="text-muted-warm lead mb-4">
+                  The central foundation of your enterprise financial ecosystem. We build end-to-end accounting structures that ensure regulatory perfection and total transparency.
+                </p>
+
+                <!-- High-Tech Metrics Bar -->
+                <div class="service-metrics-grid mb-4">
+                  <div class="metric-item">
+                    <span class="metric-val" id="metric-1">100%</span>
+                    <span class="metric-lbl" id="metric-1-lbl">Audit Accuracy</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-val" id="metric-2">Real-Time</span>
+                    <span class="metric-lbl" id="metric-2-lbl">Ledger Sync</span>
+                  </div>
+                  <div class="metric-item">
+                    <span class="metric-val" id="metric-3">Zero Risk</span>
+                    <span class="metric-lbl" id="metric-3-lbl">Compliance</span>
+                  </div>
+                </div>
+
+                <div class="d-flex align-items-center gap-3">
+                  <button class="btn-axis-primary" data-bs-toggle="modal" data-bs-target="#contactModal">
+                    Consult an Advisor <i data-lucide="arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side: Interactive Service Capability Matrix Grid -->
+            <div class="service-orbit-grid">
+              <div class="service-orbit-item is-active" 
+                   data-node="NODE 01 / ANCHOR"
+                   data-title="Accounting & Financial Management" 
+                   data-desc="The central foundation of your enterprise financial ecosystem. We build end-to-end accounting structures that ensure regulatory perfection and total transparency."
+                   data-m1="100%" data-m1-lbl="Audit Accuracy"
+                   data-m2="Real-Time" data-m2-lbl="Ledger Sync"
+                   data-m3="Zero Risk" data-m3-lbl="Compliance">
+                <div class="service-item-icon"><i data-lucide="calculator"></i></div>
+                <div class="service-item-text">
+                  <h4 class="h6 text-warm mb-1">01. Accounting & Financial</h4>
+                  <p class="text-muted-warm small mb-0">General ledger & accounting architecture</p>
+                </div>
+                <i data-lucide="chevron-right" class="text-copper service-chevron"></i>
+              </div>
+
+              <div class="service-orbit-item" 
+                   data-node="NODE 02 / OPTIMIZATION"
+                   data-title="Tax Advisory & Optimization" 
+                   data-desc="Strategic corporate tax structuring, international compliance, and aggressive risk mitigation strategies designed to preserve capital and maximize net returns."
+                   data-m1="35%+" data-m1-lbl="Tax Savings"
+                   data-m2="Global" data-m2-lbl="Jurisdiction Prep"
+                   data-m3="Proactive" data-m3-lbl="Forward Planning">
+                <div class="service-item-icon"><i data-lucide="pie-chart"></i></div>
+                <div class="service-item-text">
+                  <h4 class="h6 text-warm mb-1">02. Tax Advisory</h4>
+                  <p class="text-muted-warm small mb-0">Strategic corporate tax optimization</p>
+                </div>
+                <i data-lucide="chevron-right" class="text-copper service-chevron"></i>
+              </div>
+
+              <div class="service-orbit-item" 
+                   data-node="NODE 03 / RECONCILIATION"
+                   data-title="Bookkeeping & Ledger Systems" 
+                   data-desc="Continuous transaction reconciliation, cloud ledger synchronization, and audit-ready bookkeeping protocols tailored for modern growing businesses."
+                   data-m1="Daily" data-m1-lbl="Transaction Reconciliation"
+                   data-m2="Cloud Sync" data-m2-lbl="Automated Ingestion"
+                   data-m3="Flawless" data-m3-lbl="Journal Integrity">
+                <div class="service-item-icon"><i data-lucide="layers"></i></div>
+                <div class="service-item-text">
+                  <h4 class="h6 text-warm mb-1">03. Bookkeeping Systems</h4>
+                  <p class="text-muted-warm small mb-0">Continuous transaction reconciliation</p>
+                </div>
+                <i data-lucide="chevron-right" class="text-copper service-chevron"></i>
+              </div>
+
+              <div class="service-orbit-item" 
+                   data-node="NODE 04 / ANALYTICS"
+                   data-title="Financial Reporting & Analytics" 
+                   data-desc="Bespoke executive dashboards, profit margin breakdown, and real-time cash flow monitoring for accurate stakeholder reporting and forecasting."
+                   data-m1="C-Suite" data-m1-lbl="Executive Dashboards"
+                   data-m2="Weekly" data-m2-lbl="Cash Flow Analysis"
+                   data-m3="Predictive" data-m3-lbl="Growth Models">
+                <div class="service-item-icon"><i data-lucide="trending-up"></i></div>
+                <div class="service-item-text">
+                  <h4 class="h6 text-warm mb-1">04. Financial Reporting</h4>
+                  <p class="text-muted-warm small mb-0">Bespoke executive dashboards & analytics</p>
+                </div>
+                <i data-lucide="chevron-right" class="text-copper service-chevron"></i>
+              </div>
+
+              <div class="service-orbit-item" 
+                   data-node="NODE 05 / GOVERNANCE"
+                   data-title="Regulatory Compliance & Audit" 
+                   data-desc="Complete statutory audit preparation, government filing alignment, and compliance risk assessments to guarantee flawless organizational standing."
+                   data-m1="Statutory" data-m1-lbl="Audit Preparedness"
+                   data-m2="100%" data-m2-lbl="Filing Guarantee"
+                   data-m3="Zero Penalty" data-m3-lbl="Compliance History">
+                <div class="service-item-icon"><i data-lucide="shield-check"></i></div>
+                <div class="service-item-text">
+                  <h4 class="h6 text-warm mb-1">05. Compliance & Audit</h4>
+                  <p class="text-muted-warm small mb-0">Statutory audit prep & regulatory filings</p>
+                </div>
+                <i data-lucide="chevron-right" class="text-copper service-chevron"></i>
+              </div>
+
+              <div class="service-orbit-item" 
+                   data-node="NODE 06 / ADVISORY"
+                   data-title="Strategic Business Advisory" 
+                   data-desc="Mergers, acquisitions, valuation support, and capital allocation frameworks designed to guide executive leadership into confident expansion."
+                   data-m1="M&A Ready" data-m1-lbl="Valuation Models"
+                   data-m2="Capital" data-m2-lbl="Optimization Strategy"
+                   data-m3="Executive" data-m3-lbl="Strategic Counsel">
+                <div class="service-item-icon"><i data-lucide="building-2"></i></div>
+                <div class="service-item-text">
+                  <h4 class="h6 text-warm mb-1">06. Business Advisory</h4>
+                  <p class="text-muted-warm small mb-0">M&A support & growth modeling</p>
+                </div>
+                <i data-lucide="chevron-right" class="text-copper service-chevron"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: NUMBERS IN MOTION -->
+      <section id="motion" class="motion-section env-dark">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+              <div class="eyebrow">CINEMATIC VISUALIZATION</div>
+              <h2 class="display-4 text-warm mb-4">Better Numbers Create Better Decisions.</h2>
+              <p class="text-muted-warm lead">
+                Clear records make it easier to understand where your business stands and where it can go next.
+              </p>
+            </div>
+            <div class="col-lg-6">
+              <div class="row g-4">
+                <div class="col-sm-6 col-12">
+                  <div class="stat-card-box">
+                    <div class="stat-number" data-count="99.98" data-prefix="" data-suffix="%">99.98%</div>
+                    <div class="stat-label">Reconciliation Accuracy</div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-12">
+                  <div class="stat-card-box">
+                    <div class="stat-number" data-count="450" data-prefix="$" data-suffix="M+">$450M+</div>
+                    <div class="stat-label">Client Assets Managed</div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-12">
+                  <div class="stat-card-box">
+                    <div class="stat-number" data-count="15" data-prefix="" data-suffix="+">15+</div>
+                    <div class="stat-label">Years Financial Expertise</div>
+                  </div>
+                </div>
+                <div class="col-sm-6 col-12">
+                  <div class="stat-card-box">
+                    <div class="stat-number" data-count="100" data-prefix="" data-suffix="%">100%</div>
+                    <div class="stat-label">Compliance Record</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: INTERACTIVE TAX OPTIMIZATION & CAPITAL YIELD CALCULATOR -->
+      <section id="calculator" class="calculator-section env-dark">
+        <div class="container">
+          <div class="text-center max-w-700 mx-auto mb-5">
+            <div class="eyebrow justify-content-center"><span class="badge-dot"></span> INTERACTIVE TAX ADVISORY MODEL</div>
+            <h2 class="display-4 text-warm">Calculate Your Enterprise Tax Yield</h2>
+            <p class="text-muted-warm lead">
+              Adjust your corporate revenue and tax parameters below to estimate annual capital optimization with Axis Ledger.
+            </p>
+          </div>
+
+          <div class="calculator-card-wrapper">
+            <div class="row g-5 align-items-center">
+              <!-- Left Column: Interactive Input Controls -->
+              <div class="col-lg-6">
+                <div class="calc-controls-box">
+                  
+                  <!-- Control 1: Annual Corporate Revenue Slider -->
+                  <div class="calc-control-group mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <label class="calc-label"><i data-lucide="dollar-sign" class="text-copper me-1"></i> Annual Corporate Revenue</label>
+                      <span id="calc-revenue-val" class="calc-val-badge">$15,000,000</span>
+                    </div>
+                    <input type="range" class="form-range calc-slider" id="calc-revenue-slider" min="1000000" max="100000000" step="1000000" value="15000000">
+                    <div class="d-flex justify-content-between text-muted-warm tiny font-mono mt-1">
+                      <span>$1M</span>
+                      <span>$50M</span>
+                      <span>$100M+</span>
+                    </div>
+                  </div>
+
+                  <!-- Control 2: Current Corporate Tax Rate Slider -->
+                  <div class="calc-control-group mb-4">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                      <label class="calc-label"><i data-lucide="percent" class="text-copper me-1"></i> Current Effective Tax Rate</label>
+                      <span id="calc-taxrate-val" class="calc-val-badge">28%</span>
+                    </div>
+                    <input type="range" class="form-range calc-slider" id="calc-taxrate-slider" min="15" max="40" step="1" value="28">
+                    <div class="d-flex justify-content-between text-muted-warm tiny font-mono mt-1">
+                      <span>15%</span>
+                      <span>28%</span>
+                      <span>40%</span>
+                    </div>
+                  </div>
+
+                  <!-- Control 3: Corporate Structure Selector -->
+                  <div class="calc-control-group">
+                    <label class="calc-label mb-2"><i data-lucide="building" class="text-copper me-1"></i> Corporate Entity Structure</label>
+                    <select id="calc-structure-select" class="form-axis-control">
+                      <option value="0.12">C-Corporation / Multi-Entity (12% optimization)</option>
+                      <option value="0.08">S-Corporation / Pass-Through (8% optimization)</option>
+                      <option value="0.15">Private Equity / Investment Portfolio (15% optimization)</option>
+                      <option value="0.18">Cross-Border & Global Subsidiary (18% optimization)</option>
+                    </select>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Right Column: Real-Time Calculated Results Card -->
+              <div class="col-lg-6">
+                <div class="calc-result-box">
+                  <div class="eyebrow mb-2">ESTIMATED ANNUAL CAPITAL OPTIMIZATION</div>
+                  
+                  <div class="calc-result-highlight mb-4">
+                    <div class="calc-result-currency">$</div>
+                    <div id="calc-savings-output" class="calc-result-amount">504,000</div>
+                    <div class="calc-result-unit">/ yr</div>
+                  </div>
+
+                  <p class="text-muted-warm small mb-4">
+                    Based on Axis Ledger's architectural tax deduction matrix, double-entry reconciliation, and statutory deduction optimization.
+                  </p>
+
+                  <div class="calc-metrics-row mb-4">
+                    <div class="calc-submetric">
+                      <span class="submetric-val" id="calc-effective-tax">24.6%</span>
+                      <span class="submetric-lbl">Projected Effective Rate</span>
+                    </div>
+                    <div class="calc-submetric">
+                      <span class="submetric-val">99.4%</span>
+                      <span class="submetric-lbl">Audit Risk Reduction</span>
+                    </div>
+                    <div class="calc-submetric">
+                      <span class="submetric-val">100%</span>
+                      <span class="submetric-lbl">IRS e-File Ready</span>
+                    </div>
+                  </div>
+
+                  <button class="btn-axis-primary w-100 justify-content-center btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">
+                    Lock In This Optimization <i data-lucide="arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: THE CLIENT JOURNEY (THE PROGRESSION - CENTER LINE ALTERNATING TIMELINE) -->
+      <section id="journey" class="journey-section env-dark">
+        <div class="container">
+          <div class="text-center max-w-700 mx-auto">
+            <div class="eyebrow justify-content-center">THE PROGRESSION</div>
+            <h2 class="display-4 text-warm">The Journey to Clarity</h2>
+            <p class="text-muted-warm">A structured 5-stage transformation designed for lasting financial certainty.</p>
+          </div>
+
+          <!-- Vertical Center Line Timeline -->
+          <div class="journey-timeline-center">
+            <div class="timeline-center-line"></div>
+
+            <!-- Step 01 (Left) -->
+            <div class="timeline-row item-left">
+              <div class="timeline-content-card">
+                <div class="eyebrow mb-2">STAGE 01</div>
+                <h3 class="h4 text-warm mb-2">Understand</h3>
+                <p class="text-muted-warm mb-0">We conduct a complete forensic review of your current accounts, identifying structural gaps and tax opportunities.</p>
+              </div>
+              <div class="timeline-node-badge">01</div>
+              <div class="timeline-empty-space"></div>
+            </div>
+
+            <!-- Step 02 (Right) -->
+            <div class="timeline-row item-right">
+              <div class="timeline-empty-space"></div>
+              <div class="timeline-node-badge">02</div>
+              <div class="timeline-content-card">
+                <div class="eyebrow mb-2">STAGE 02</div>
+                <h3 class="h4 text-warm mb-2">Organize</h3>
+                <p class="text-muted-warm mb-0">We standardize chaotic ledgers, clean transaction histories, and deploy precision bookkeeping frameworks.</p>
+              </div>
+            </div>
+
+            <!-- Step 03 (Left) -->
+            <div class="timeline-row item-left">
+              <div class="timeline-content-card">
+                <div class="eyebrow mb-2">STAGE 03</div>
+                <h3 class="h4 text-warm mb-2">Analyze</h3>
+                <p class="text-muted-warm mb-0">We transform raw numbers into dynamic cash flow analytics, profit modeling, and real-time operational insights.</p>
+              </div>
+              <div class="timeline-node-badge">03</div>
+              <div class="timeline-empty-space"></div>
+            </div>
+
+            <!-- Step 04 (Right) -->
+            <div class="timeline-row item-right">
+              <div class="timeline-empty-space"></div>
+              <div class="timeline-node-badge">04</div>
+              <div class="timeline-content-card">
+                <div class="eyebrow mb-2">STAGE 04</div>
+                <h3 class="h4 text-warm mb-2">Advise</h3>
+                <p class="text-muted-warm mb-0">We deliver strategic tax advice, capital allocation guidance, and executive advisory to drive growth.</p>
+              </div>
+            </div>
+
+            <!-- Step 05 (Left) -->
+            <div class="timeline-row item-left">
+              <div class="timeline-content-card">
+                <div class="eyebrow mb-2">STAGE 05</div>
+                <h3 class="h4 text-warm mb-2">Move Forward</h3>
+                <p class="text-muted-warm mb-0">You execute strategic initiatives with complete financial clarity, statutory confidence, and peace of mind.</p>
+              </div>
+              <div class="timeline-node-badge">05</div>
+              <div class="timeline-empty-space"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 8: ARCHITECTURAL GALLERY & FINANCIAL INSIGHTS -->
+      <section id="gallery" class="gallery-section env-dark">
+        <div class="container">
+          <div class="text-center max-w-700 mx-auto mb-5">
+            <div class="eyebrow justify-content-center">VISUAL INSIGHTS · ARCHITECTURAL GALLERY</div>
+            <h2 class="display-4 text-warm">Inside the Financial Systems of Axis Ledger</h2>
+            <p class="text-muted-warm lead">
+              A visual perspective on corporate tax optimization, ledger precision, executive advisory, and audit compliance.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <!-- Gallery Item 1 -->
+            <div class="col-md-6">
+              <div class="gallery-card">
+                <div class="gallery-img-wrapper">
+                  <img src="assets/images/gallery_tax_strategy.jpg" alt="Executive Corporate Tax Strategy" class="img-fluid gallery-img">
+                  <div class="gallery-badge-pill">TAX ADVISORY</div>
+                  <div class="gallery-overlay-content">
+                    <h3 class="h4 text-warm mb-1">Corporate Tax Strategy</h3>
+                    <p class="text-muted-warm small mb-0">Forensic deduction planning & global compliance frameworks.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gallery Item 2 -->
+            <div class="col-md-6">
+              <div class="gallery-card">
+                <div class="gallery-img-wrapper">
+                  <img src="assets/images/gallery_ledger_architecture.jpg" alt="Digital Financial Ledger Matrix" class="img-fluid gallery-img">
+                  <div class="gallery-badge-pill">LEDGER SYSTEMS</div>
+                  <div class="gallery-overlay-content">
+                    <h3 class="h4 text-warm mb-1">Ledger Architecture</h3>
+                    <p class="text-muted-warm small mb-0">Real-time double-entry ledger reconciliation matrix.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gallery Item 3 -->
+            <div class="col-md-6">
+              <div class="gallery-card">
+                <div class="gallery-img-wrapper">
+                  <img src="assets/images/gallery_executive_advisory.jpg" alt="Executive Financial Boardroom Advisory" class="img-fluid gallery-img">
+                  <div class="gallery-badge-pill">EXECUTIVE ADVISORY</div>
+                  <div class="gallery-overlay-content">
+                    <h3 class="h4 text-warm mb-1">Boardroom Advisory</h3>
+                    <p class="text-muted-warm small mb-0">C-suite capital allocation & strategic expansion models.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Gallery Item 4 -->
+            <div class="col-md-6">
+              <div class="gallery-card">
+                <div class="gallery-img-wrapper">
+                  <img src="assets/images/gallery_audit_compliance.jpg" alt="Statutory Audit & Compliance Verification" class="img-fluid gallery-img">
+                  <div class="gallery-badge-pill">COMPLIANCE</div>
+                  <div class="gallery-overlay-content">
+                    <h3 class="h4 text-warm mb-1">Audit Verification</h3>
+                    <p class="text-muted-warm small mb-0">Statutory audit alignment & zero-margin error verification.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: EXECUTIVE BOARDROOM CLIENT TESTIMONIALS SLIDER -->
+      <section id="testimonials" class="testimonials-section env-dark">
+        <div class="container">
+          <div class="text-center max-w-700 mx-auto mb-5">
+            <div class="eyebrow justify-content-center"><span class="badge-dot"></span> C-SUITE ENDORSEMENTS · VERIFIED OUTCOMES</div>
+            <h2 class="display-4 text-warm">Trusted in the Boardroom</h2>
+            <p class="text-muted-warm lead">
+              What CFOs, Managing Directors, and Enterprise Founders say about Axis Ledger's architectural precision.
+            </p>
+          </div>
+
+          <div class="testimonial-slider-container">
+            <div class="row align-items-center">
+              
+              <!-- Active Testimonial Card Frame -->
+              <div class="col-lg-10 mx-auto">
+                <div class="testimonial-glass-card">
+                  <div class="quote-mark">“</div>
+                  
+                  <div class="testimonial-body">
+                    <p id="testimonial-quote" class="testimonial-quote-text">
+                      "Axis Ledger restructured our general ledger matrix across 14 global subsidiaries, preserving $1.8M in cross-border tax liabilities in our very first year."
+                    </p>
+                  </div>
+
+                  <div class="testimonial-footer d-flex flex-wrap align-items-center justify-content-between gap-3 mt-4 pt-4">
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="executive-avatar" id="testimonial-avatar-initials">MV</div>
+                      <div>
+                        <h4 id="testimonial-author-name" class="h5 text-warm mb-0">Marcus Vance</h4>
+                        <span id="testimonial-author-role" class="text-muted-warm small">Chief Financial Officer at Apex Pay Global</span>
+                      </div>
+                    </div>
+
+                    <div class="d-flex align-items-center gap-3">
+                      <div class="testimonial-metric-pill" id="testimonial-metric">+$1.8M Tax Capital Preserved</div>
+                      <div class="verification-badge"><i data-lucide="shield-check" class="text-copper me-1"></i> Verified Client</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Slider Controls & Dots Navigation -->
+                <div class="d-flex align-items-center justify-content-between mt-4">
+                  <div class="testimonial-dots d-flex gap-2">
+                    <span class="t-dot is-active" data-slide="0"></span>
+                    <span class="t-dot" data-slide="1"></span>
+                    <span class="t-dot" data-slide="2"></span>
+                  </div>
+
+                  <div class="slider-nav-btns d-flex gap-2">
+                    <button type="button" class="t-nav-btn id-prev" id="t-btn-prev" aria-label="Previous Testimonial">
+                      <i data-lucide="chevron-left"></i>
+                    </button>
+                    <button type="button" class="t-nav-btn id-next" id="t-btn-next" aria-label="Next Testimonial">
+                      <i data-lucide="chevron-right"></i>
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION: EXECUTIVE AUDIT READINESS DIAGNOSTIC ASSESSMENT WIDGET -->
+      <section id="assessment" class="assessment-section env-dark">
+        <div class="container">
+          <div class="text-center max-w-700 mx-auto mb-5">
+            <div class="eyebrow justify-content-center"><span class="badge-dot"></span> DIAGNOSTIC COMPLIANCE INDEX</div>
+            <h2 class="display-4 text-warm">Check Your Firm's Audit Readiness Score</h2>
+            <p class="text-muted-warm lead">Select your current accounting practices below to compute your live audit readiness score.</p>
+          </div>
+
+          <div class="assessment-card-wrapper">
+            <div class="row g-5 align-items-center">
+              <!-- Left Column: Interactive Diagnostic Questions -->
+              <div class="col-lg-7">
+                <div class="audit-questions-box">
+                  
+                  <!-- Question 1 -->
+                  <div class="audit-q-group mb-4">
+                    <label class="audit-q-title mb-2">1. Ledger Reconciliation Frequency</label>
+                    <div class="audit-options-grid d-flex flex-wrap gap-2">
+                      <button type="button" class="audit-opt-btn is-selected" data-q="1" data-val="35">Daily Sync (+35%)</button>
+                      <button type="button" class="audit-opt-btn" data-q="1" data-val="20">Monthly Batch (+20%)</button>
+                      <button type="button" class="audit-opt-btn" data-q="1" data-val="5">Year-End Manual (+5%)</button>
+                    </div>
+                  </div>
+
+                  <!-- Question 2 -->
+                  <div class="audit-q-group mb-4">
+                    <label class="audit-q-title mb-2">2. Double-Entry Journal Governance</label>
+                    <div class="audit-options-grid d-flex flex-wrap gap-2">
+                      <button type="button" class="audit-opt-btn is-selected" data-q="2" data-val="35">CPA Standard (+35%)</button>
+                      <button type="button" class="audit-opt-btn" data-q="2" data-val="15">Partial Policy (+15%)</button>
+                      <button type="button" class="audit-opt-btn" data-q="2" data-val="0">No Written Rules (+0%)</button>
+                    </div>
+                  </div>
+
+                  <!-- Question 3 -->
+                  <div class="audit-q-group">
+                    <label class="audit-q-title mb-2">3. Corporate Tax Deduction Optimization</label>
+                    <div class="audit-options-grid d-flex flex-wrap gap-2">
+                      <button type="button" class="audit-opt-btn is-selected" data-q="3" data-val="30">Proactive Strategy (+30%)</button>
+                      <button type="button" class="audit-opt-btn" data-q="3" data-val="15">Basic Tax Prep (+15%)</button>
+                      <button type="button" class="audit-opt-btn" data-q="3" data-val="0">Reactive Filing (+0%)</button>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              <!-- Right Column: Live Audit Score Display -->
+              <div class="col-lg-5">
+                <div class="audit-score-card text-center">
+                  <div class="eyebrow justify-content-center mb-2">AUDIT READINESS SCORE</div>
+                  
+                  <div class="score-circle-wrapper my-3 mx-auto" id="score-circle">
+                    <span id="audit-score-num" class="score-number">100%</span>
+                  </div>
+
+                  <h3 id="audit-score-title" class="h5 text-warm mb-2">Flawless Audit Preparedness</h3>
+                  <p id="audit-score-desc" class="text-muted-warm small mb-4">
+                    Your ledger structure meets top CPA standards. Zero IRS penalty exposure detected.
+                  </p>
+
+                  <button type="button" class="btn-axis-primary w-100 justify-content-center" data-bs-toggle="modal" data-bs-target="#contactModal">
+                    Get Forensic Audit Consultation <i data-lucide="arrow-right"></i>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: ADVANCED SIDE-BY-SIDE CORE PRINCIPLES (WHY AXIS LEDGER) -->
+      <section id="why-axis" class="why-section env-warm">
+        <div class="grid-overlay"></div>
+        <div class="container position-relative z-2">
+          
+          <div class="row align-items-center gy-5">
+            <!-- Left Side: Narrative & 3D Monolith Artwork Frame -->
+            <div class="col-lg-5">
+              <div class="principles-left-box">
+                <div class="eyebrow text-copper">CORE PRINCIPLES · THE AXIS SYSTEM</div>
+                <h2 class="display-4 text-midnight mb-3">Built on Architectural Precision.</h2>
+                <p class="text-muted-dark lead mb-4">
+                  We replace guesswork with calculation, bringing order, control, and clarity to your financial ecosystem.
+                </p>
+
+                <!-- Side Image Frame -->
+                <div class="principles-side-frame">
+                  <img src="assets/images/core_principles.jpg" alt="Global Financial Balance - Core Principles" class="img-fluid side-frame-img">
+                  <div class="side-frame-overlay"></div>
+                  <div class="side-frame-badge">
+                    <i data-lucide="scale" class="text-copper me-1"></i> GLOBAL BALANCE & CAPITAL INTEGRITY
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Side: 2x2 Grid of Monolith Cards -->
+            <div class="col-lg-7">
+              <div class="row g-3">
+                <!-- Principle 01 -->
+                <div class="col-md-6">
+                  <div class="advanced-principle-card">
+                    <div class="card-bg-num">01</div>
+                    <div class="card-icon-avatar"><i data-lucide="target"></i></div>
+                    <div class="card-step-tag">PRINCIPLE 01</div>
+                    <h3 class="h5 text-midnight mb-2">Precision</h3>
+                    <p class="text-muted-dark small mb-3">
+                      Microscopic attention to ledger detail, compliance mandates, and tax schedules. We leave zero room for error.
+                    </p>
+                    <div class="card-metric-badge">
+                      <i data-lucide="check-circle-2" class="text-copper me-1"></i> 99.98% Accuracy
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Principle 02 -->
+                <div class="col-md-6">
+                  <div class="advanced-principle-card">
+                    <div class="card-bg-num">02</div>
+                    <div class="card-icon-avatar"><i data-lucide="eye"></i></div>
+                    <div class="card-step-tag">PRINCIPLE 02</div>
+                    <h3 class="h5 text-midnight mb-2">Clarity</h3>
+                    <p class="text-muted-dark small mb-3">
+                      Complex balance sheets distilled into intuitive executive dashboards, giving C-suite leadership instant visibility.
+                    </p>
+                    <div class="card-metric-badge">
+                      <i data-lucide="activity" class="text-copper me-1"></i> Real-Time Visuals
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Principle 03 -->
+                <div class="col-md-6">
+                  <div class="advanced-principle-card">
+                    <div class="card-bg-num">03</div>
+                    <div class="card-icon-avatar"><i data-lucide="shield-check"></i></div>
+                    <div class="card-step-tag">PRINCIPLE 03</div>
+                    <h3 class="h5 text-midnight mb-2">Reliability</h3>
+                    <p class="text-muted-dark small mb-3">
+                      Dependable reporting deadlines, proactive tax filings, and uninterrupted financial stewardship you can trust.
+                    </p>
+                    <div class="card-metric-badge">
+                      <i data-lucide="clock" class="text-copper me-1"></i> 100% On-Time Filings
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Principle 04 -->
+                <div class="col-md-6">
+                  <div class="advanced-principle-card">
+                    <div class="card-bg-num">04</div>
+                    <div class="card-icon-avatar"><i data-lucide="compass"></i></div>
+                    <div class="card-step-tag">PRINCIPLE 04</div>
+                    <h3 class="h5 text-midnight mb-2">Strategic Thinking</h3>
+                    <p class="text-muted-dark small mb-3">
+                      Beyond traditional accounting—we partner with executive leadership to unlock capital yield and enterprise value.
+                    </p>
+                    <div class="card-metric-badge">
+                      <i data-lucide="trending-up" class="text-copper me-1"></i> Capital Yield Growth
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SECTION 10: FINAL RESOLUTION -->
+      <section id="resolution" class="resolution-section env-dark">
+        <div class="container">
+          <div class="resolution-box mx-auto">
+            <div class="eyebrow justify-content-center">COMPLETE CLARITY</div>
+            <h2 class="display-4 text-warm mb-3">Your Numbers. In Perfect Perspective.</h2>
+            <p class="text-muted-warm lead mb-4">
+              Bring structure to your finances and confidence to your next decision.
+            </p>
+            <button class="btn-axis-primary btn-lg" data-bs-toggle="modal" data-bs-target="#contactModal">
+              Talk to an Accountant
+            </button>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- COMPREHENSIVE EXECUTIVE LUXURY FOOTER -->
+    <footer class="footer-axis">
+      <div class="container">
+        
+        <!-- Top Executive Subscription Banner -->
+        <div class="footer-newsletter-banner mb-5">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-7">
+              <div class="d-flex align-items-center gap-3">
+                <div class="newsletter-icon"><i data-lucide="mail"></i></div>
+                <div>
+                  <h3 class="h4 text-warm mb-1">Subscribe to Financial Intelligence Briefings</h3>
+                  <p class="text-muted-warm small mb-0">Receive quarterly updates on corporate tax optimization, regulatory changes, and capital strategies.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <form class="newsletter-form d-flex gap-2" onsubmit="event.preventDefault(); alert('Thank you for subscribing to Axis Ledger Briefings.'); this.reset();">
+                <input type="email" class="form-axis-control" placeholder="Enter your executive email..." required>
+                <button type="submit" class="btn-axis-primary text-nowrap">Subscribe</button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <!-- Main 4-Column Footer Navigation Grid -->
+        <div class="row g-4 mb-5">
+          <!-- Column 1: Brand & Firm Info -->
+          <div class="col-lg-4 col-md-6 mb-4 mb-lg-0">
+            <a href="#hero" class="brand-logo mb-3">
+              <div class="brand-icon"></div>
+              <div class="brand-title">AXIS <span>LEDGER</span></div>
+            </a>
+            <p class="text-muted-warm small mb-4" style="line-height: 1.7; max-width: 320px;">
+              Proactive Accounting, Corporate Tax Advisory, and Architectural Financial Systems for forward-thinking enterprise leadership.
+            </p>
+            <div class="footer-contact-info small text-muted-warm d-flex flex-column gap-2 mb-4">
+              <div><i data-lucide="map-pin" class="text-copper me-2"></i> Wall Street Financial Tower, New York, NY 10005</div>
+              <div><i data-lucide="phone" class="text-copper me-2"></i> +1 (800) 555-AXIS / +1 (212) 480-9900</div>
+              <div><i data-lucide="mail" class="text-copper me-2"></i> advisory@axisledger.com</div>
+            </div>
+            <div class="footer-social-links d-flex gap-2">
+              <a href="#" class="social-icon-btn" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+              <a href="#" class="social-icon-btn" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+              <a href="#" class="social-icon-btn" aria-label="Global Network"><i data-lucide="globe"></i></a>
+              <a href="#" class="social-icon-btn" aria-label="Compliance Vault"><i data-lucide="shield"></i></a>
+            </div>
+          </div>
+
+          <!-- Column 2: Architectural Services -->
+          <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+            <h4 class="footer-col-title">Core Services</h4>
+            <ul class="footer-menu-list">
+              <li><a href="#services"><i data-lucide="chevron-right" class="text-copper me-1"></i> Accounting Architecture</a></li>
+              <li><a href="#services"><i data-lucide="chevron-right" class="text-copper me-1"></i> Corporate Tax Advisory</a></li>
+              <li><a href="#services"><i data-lucide="chevron-right" class="text-copper me-1"></i> Bookkeeping & Ledger Sync</a></li>
+              <li><a href="#services"><i data-lucide="chevron-right" class="text-copper me-1"></i> C-Suite Financial Reporting</a></li>
+              <li><a href="#services"><i data-lucide="chevron-right" class="text-copper me-1"></i> Regulatory Audit Preparedness</a></li>
+              <li><a href="#services"><i data-lucide="chevron-right" class="text-copper me-1"></i> Strategic M&A Advisory</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 3: Industry Practice Areas -->
+          <div class="col-lg-3 col-md-6 mb-4 mb-lg-0">
+            <h4 class="footer-col-title">Practice Areas</h4>
+            <ul class="footer-menu-list">
+              <li><a href="#expertise"><i data-lucide="chevron-right" class="text-copper me-1"></i> Venture-Backed Startups</a></li>
+              <li><a href="#expertise"><i data-lucide="chevron-right" class="text-copper me-1"></i> Middle-Market Enterprises</a></li>
+              <li><a href="#expertise"><i data-lucide="chevron-right" class="text-copper me-1"></i> Private Equity Portfolios</a></li>
+              <li><a href="#expertise"><i data-lucide="chevron-right" class="text-copper me-1"></i> Real Estate & Capital Funds</a></li>
+              <li><a href="#expertise"><i data-lucide="chevron-right" class="text-copper me-1"></i> Family Offices & HNWIs</a></li>
+              <li><a href="#expertise"><i data-lucide="chevron-right" class="text-copper me-1"></i> Cross-Border Tax Filing</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Firm Accreditations -->
+          <div class="col-lg-2 col-md-6">
+            <h4 class="footer-col-title">Accreditations</h4>
+            <div class="footer-badge-box mb-3">
+              <i data-lucide="award" class="text-copper me-2"></i>
+              <span>CPA CERTIFIED PRACTICE</span>
+            </div>
+            <div class="footer-badge-box mb-3">
+              <i data-lucide="check-square" class="text-copper me-2"></i>
+              <span>IRS AUTHORIZED e-FILE</span>
+            </div>
+            <div class="footer-badge-box mb-3">
+              <i data-lucide="shield-check" class="text-copper me-2"></i>
+              <span>AICPA MEMBER</span>
+            </div>
+            <div class="footer-badge-box">
+              <i data-lucide="lock" class="text-copper me-2"></i>
+              <span>256-BIT VAULT ENCRYPTED</span>
+            </div>
+          </div>
+        </div>
+
+        <hr style="border-color: var(--midnight-border); margin: 2.5rem 0 1.5rem;">
+
+        <!-- Bottom Copyright & Legal Links -->
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 small text-muted-warm">
+          <div>© 2026 Axis Ledger Advisory Inc. All rights reserved. Where Every Number Finds Its Place.</div>
+          <ul class="footer-legal-links d-flex gap-3 mb-0 list-unstyled">
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Engagement</a></li>
+            <li><a href="#">Regulatory Disclosures</a></li>
+            <li><a href="#">Security SLA</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- THE BALANCE POINT CAPABILITY DEEP-DIVE MODAL -->
+  <div class="modal fade modal-axis" id="balancePointModal" tabindex="-1" aria-labelledby="balancePointModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div>
+            <div class="eyebrow mb-1" id="modal-bp-num">01 / CAPABILITY</div>
+            <h3 class="modal-title h3 text-warm" id="modal-bp-title">Capability Deep-Dive</h3>
+          </div>
+          <button type="button" class="btn-close-warm" data-bs-dismiss="modal" aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body">
+          <p id="modal-bp-summary" class="text-muted-warm lead mb-4" style="border-left: 3px solid var(--copper-gold); padding-left: 1rem;">
+            Overview capability summary.
+          </p>
+
+          <div class="mb-4">
+            <h4 class="h6 text-copper text-uppercase mb-2" style="font-family: var(--font-mono); letter-spacing: 0.1em;">Executive Overview & Methodology</h4>
+            <p id="modal-bp-deepdive" class="text-muted-warm small mb-0" style="line-height: 1.7;">
+              Detailed explanation.
+            </p>
+          </div>
+
+          <div class="mb-4">
+            <h4 class="h6 text-copper text-uppercase mb-3" style="font-family: var(--font-mono); letter-spacing: 0.1em;">Core Deliverables & Standards</h4>
+            <ul class="list-unstyled d-flex flex-column gap-2 mb-0">
+              <li class="d-flex align-items-center text-warm small">
+                <i data-lucide="check-circle-2" class="text-copper me-2 flex-shrink-0"></i>
+                <span id="modal-bp-d1">Deliverable 1</span>
+              </li>
+              <li class="d-flex align-items-center text-warm small">
+                <i data-lucide="check-circle-2" class="text-copper me-2 flex-shrink-0"></i>
+                <span id="modal-bp-d2">Deliverable 2</span>
+              </li>
+              <li class="d-flex align-items-center text-warm small">
+                <i data-lucide="check-circle-2" class="text-copper me-2 flex-shrink-0"></i>
+                <span id="modal-bp-d3">Deliverable 3</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="d-flex align-items-center justify-content-between pt-3" style="border-top: 1px solid var(--midnight-border);">
+            <div class="service-status-pill">
+              <i data-lucide="shield" class="text-copper me-1"></i> <span id="modal-bp-guarantee">Guaranteed Audit Accuracy</span>
+            </div>
+            <button class="btn-axis-primary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#contactModal">
+              Consult a Specialist <i data-lucide="arrow-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTACT / CONVERSATION MODAL -->
+  <div class="modal fade modal-axis" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title h4 text-warm" id="contactModalLabel">Start a Conversation</h3>
+          <button type="button" class="btn-close-warm" data-bs-dismiss="modal" aria-label="Close">✕</button>
+        </div>
+        <div class="modal-body">
+          <div id="formSuccessAlert" class="alert alert-success d-none mb-4" style="background: rgba(197, 139, 57, 0.25); border-color: var(--copper-gold); color: var(--warm-paper);">
+            Thank you! Your advisory request has been sent. An Axis Ledger partner will reach out shortly.
+          </div>
+          <form id="axisContactForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-axis-label">Full Name</label>
+                <input type="text" class="form-axis-control" required placeholder="e.g. Eleanor Vance">
+              </div>
+              <div class="col-md-6">
+                <label class="form-axis-label">Email Address</label>
+                <input type="email" class="form-axis-control" required placeholder="e.g. eleanor@company.com">
+              </div>
+              <div class="col-md-6">
+                <label class="form-axis-label">Company / Business Name</label>
+                <input type="text" class="form-axis-control" placeholder="e.g. Axis Enterprises">
+              </div>
+              <div class="col-md-6">
+                <label class="form-axis-label">Primary Focus Area</label>
+                <select class="form-axis-control">
+                  <option>Corporate Tax Planning</option>
+                  <option>Full Accounting & Bookkeeping</option>
+                  <option>Financial Reporting & Forecasting</option>
+                  <option>Strategic Business Advisory</option>
+                  <option>Compliance & Audit Support</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-axis-label">How can we assist your business?</label>
+                <textarea class="form-axis-control" rows="4" placeholder="Briefly describe your financial requirements..."></textarea>
+              </div>
+              <div class="col-12 mt-4 text-end">
+                <button type="submit" class="btn-axis-primary">Send Advisory Request</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTTOM-LEFT EXECUTIVE AI ADVISORY & WHATSAPP CHAT WIDGET -->
+  <div class="ai-chat-widget" id="aiChatWidget">
+    <!-- Floating Trigger Button -->
+    <button type="button" class="ai-chat-trigger-btn" id="aiChatTriggerBtn" aria-label="Open AI Advisor Chat">
+      <div class="ai-trigger-pulse"></div>
+      <i data-lucide="bot" class="ai-icon"></i>
+      <span class="ai-trigger-label"><span class="d-none d-sm-inline">AI Advisor & WhatsApp</span><span class="d-inline d-sm-none">AI Advisor</span></span>
+    </button>
+
+    <!-- Glassmorphic Chat Popup Window -->
+    <div class="ai-chat-window" id="aiChatWindow">
+      <!-- Window Header -->
+      <div class="ai-chat-header d-flex align-items-center justify-content-between">
+        <div class="d-flex align-items-center gap-2">
+          <div class="ai-avatar-icon"><i data-lucide="bot"></i></div>
+          <div>
+            <h4 class="h6 text-warm mb-0">Axis AI Advisory</h4>
+            <span class="online-status-tag"><span class="green-dot"></span> Online · Instant Support</span>
+          </div>
+        </div>
+
+        <div class="d-flex align-items-center gap-2">
+          <a href="https://wa.me/18005552947?text=Hello%20Axis%20Ledger,%20I%20would%20like%20to%20inquire%20about%20corporate%20tax%20advisory." target="_blank" rel="noopener noreferrer" class="whatsapp-header-btn" title="Chat directly on WhatsApp">
+            <svg viewBox="0 0 32 32" width="16" height="16" fill="#ffffff" class="me-1"><path d="M16 2a13.9 13.9 0 0 0-11.8 21.3L2 30l6.9-2.2A13.9 13.9 0 1 0 16 2zm0 25.5a11.5 11.5 0 0 1-5.9-1.6l-.4-.3-4.4 1.4 1.4-4.3-.3-.5A11.6 11.6 0 1 1 16 27.5zm6.4-8.6c-.4-.2-2.1-1.1-2.4-1.2-.4-.1-.6.2-.9.5s-.9 1.1-1.1 1.3c-.2.2-.4.2-.8 0a10.2 10.2 0 0 1-3-1.8 11.3 11.3 0 0 1-2.1-2.6c-.2-.4 0-.6.1-.8.2-.2.4-.4.6-.6.2-.2.3-.4.4-.6.1-.2 0-.4 0-.6s-.9-2.2-1.2-3c-.3-.8-.6-.7-.9-.7h-.7c-.2 0-.7.1-1 .5s-1.3 1.3-1.3 3.1 1.3 3.6 1.5 3.9c.2.2 2.6 4 6.3 5.6.9.4 1.6.6 2.1.8.9.3 1.7.2 2.3.1.7-.1 2.1-.9 2.4-1.7.3-.8.3-1.5.2-1.7 0-.3-.3-.4-.7-.6z"/></svg> WhatsApp
+          </a>
+          <button type="button" class="ai-chat-close-btn" id="aiChatCloseBtn" aria-label="Close Chat">✕</button>
+        </div>
+      </div>
+
+      <!-- Chat Body -->
+      <div class="ai-chat-body" id="aiChatBody">
+        <div class="chat-msg msg-ai">
+          <div class="msg-bubble">
+            Welcome to Axis Ledger. I am your Executive AI Financial Advisor. How can I assist your business with tax advisory or ledger architecture today?
+          </div>
+        </div>
+
+        <!-- Quick Action Prompt Pills -->
+        <div class="chat-quick-prompts my-3 d-flex flex-wrap gap-1">
+          <button type="button" class="quick-prompt-btn" data-prompt="How can Axis Ledger lower our corporate tax rate?">Tax Yield</button>
+          <button type="button" class="quick-prompt-btn" data-prompt="What is involved in a forensic audit review?">Audit Readiness</button>
+          <button type="button" class="quick-prompt-btn" data-prompt="How do I schedule a C-suite advisory session?">Book Partner</button>
+        </div>
+      </div>
+
+      <!-- Chat Input Area -->
+      <form class="ai-chat-input-area d-flex gap-2" id="aiChatForm">
+        <input type="text" id="aiChatInput" class="form-axis-control form-control-sm" placeholder="Ask about tax, audit, bookkeeping..." required autocomplete="off">
+        <button type="submit" class="btn-axis-primary py-1 px-3" aria-label="Send Message"><i data-lucide="send"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FLOATING BACK TO TOP BUTTON -->
+  <button type="button" class="back-to-top-btn" id="backToTopBtn" aria-label="Back to Top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <!-- Bootstrap 5 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Lucide Icons Initialize -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!-- Main Custom JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
